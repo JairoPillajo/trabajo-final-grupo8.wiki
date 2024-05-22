@@ -11,3 +11,8 @@ Planteamiento:
 * Usar algún algoritmo de aprendizaje automático o aprendizaje profundo.
 * Generar un modelo.
 * Consumir el modelo desde servicio web.
+
+---
+![Markdown](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)
+
+![Prueba Git](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
